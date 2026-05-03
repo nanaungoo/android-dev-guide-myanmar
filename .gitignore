@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+.gradle/
+build/
+/local.properties
+
+# Android
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Secrets
+*.jks
+*.keystore
+google-services.json
